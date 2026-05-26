@@ -1,0 +1,6 @@
+{
+  "name": "Apex Market Intelligence Terminal",
+  "description": "Ultra-premium, institutional-grade global stock core terminal powered by deep AI research, predictive analytics, and real-time insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-space: "Space Grotesk", sans-serif;
+
+  --color-brand-obsidian: #020617;
+  --color-brand-midnight: #0f172a;
+  --color-brand-card: #0f172a;
+  --color-brand-cyan: #38bdf8;
+  --color-brand-neon-green: #10b981;
+  --color-brand-neon-red: #ef4444;
+  --color-brand-gold: #f59e0b;
+}
+
+/* Base custom classes matching Technical Dashboard theme */
+body {
+  background-color: #020617;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Technical grid and panel containers with precise #1e293b styling */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #1e293b;
+  border-radius: 4px;
+}
+
+.glass-panel-hover {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(15, 23, 42, 0.7);
+  border-color: #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.12);
+}
+
+/* Interactive matrix background */
+.matrix-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(30, 41, 59, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.15) 1px, transparent 1px);
+}
+
+/* Glowing text matching design accents */
+.neon-glow-cyan {
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.45);
+}
+
+.neon-glow-green {
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.45);
+}
+
+.neon-glow-red {
+  text-shadow: 0 0 10px rgba(239, 68, 68, 0.45);
+}
+
+.ai-glow {
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.3) !important;
+}
+
+/* gain & loss custom properties override */
+.gain {
+  color: #10b981;
+}
+
+.loss {
+  color: #ef4444;
+}
+
+.pill {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* Customized thin terminal scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* Pulse keyframes for live ticks */
+@keyframes neon-pulse {
+  0% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.1); opacity: 1; filter: brightness(1.15); }
+  100% { transform: scale(1); opacity: 0.9; }
+}
+
+.live-pulse {
+  animation: neon-pulse 1.8s infinite ease-in-out;
+}
+
+/* Cinematic matrix glowing flow */
+.glow-bg-radial {
+  background: radial-gradient(circle at 50% -20%, rgba(56, 189, 248, 0.18) 0%, transparent 60%);
+}
